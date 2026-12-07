@@ -1,0 +1,308 @@
+{% extends "base.html" %}
+{% block title %}Home - DNSC e-Clearance Hub{% endblock %}
+
+{% block header_right %}
+<div class="d-flex align-items-center gap-3">
+  <span class="text-white-50 small d-none d-sm-inline" id="whoami"></span>
+  <button type="button" class="btn btn-outline-light btn-sm d-none" id="logout-button">Log out</button>
+</div>
+{% endblock %}
+
+{% block content %}
+<div id="home-loading" class="text-center text-muted py-5">Loading your account...</div>
+
+{# Clearance deadline (Step 21, R6): the same card for every role. Filled in by home.js from GET /api/deadline. #}
+<div id="deadline-card" class="card hub-card shadow-sm mb-4 d-none" aria-labelledby="deadline-label">
+  <div class="card-body p-4">
+    <div class="d-flex flex-wrap justify-content-between align-items-start gap-3">
+      <div>
+        <div class="text-muted small" id="deadline-label"></div>
+        <div class="h4 mb-0" id="deadline-date"></div>
+      </div>
+      <span id="deadline-badge" class="status-badge" role="status"></span>
+    </div>
+    <p class="small text-muted mt-3 mb-0" id="deadline-note"></p>
+    <p class="small text-warning-emphasis mt-1 mb-0 d-none" id="deadline-warning"></p>
+  </div>
+</div>
+
+{# Fallback card for any role without a dashboard of its own. #}
+<div id="home-content" class="d-none">
+  <div class="card hub-card shadow-sm">
+    <div class="card-body p-4">
+      <h1 class="h4 mb-1" id="welcome"></h1>
+      <p class="text-muted" id="role-line"></p>
+      <div class="alert alert-info mb-0" id="coming-soon"></div>
+    </div>
+  </div>
+</div>
+
+{# Admin dashboard (Step 20 & Step 22). Filled in by admin.js. #}
+<section id="admin-dashboard" class="d-none" aria-labelledby="admin-title">
+  <div class="card hub-card shadow-sm mb-4">
+    <div class="card-body p-4">
+      <h1 class="h4 mb-1" id="admin-title">Administration</h1>
+      <p class="text-muted mb-0" id="admin-sub"></p>
+    </div>
+  </div>
+
+  <div class="row g-3 mb-4" id="admin-summary"></div>
+
+  {# Registrar report export card (Step 22, R10 & R16) #}
+  <div class="card hub-card shadow-sm mb-4" id="registrar-report-card">
+    <div class="card-body p-4">
+      <div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-3">
+        <div>
+          <h2 class="h5 mb-1">Registrar clearance report</h2>
+          <p class="text-muted small mb-0">Export clearance status in CSV, JSON, or XML. Student IDs are masked by default for posted reports.</p>
+        </div>
+      </div>
+      <div class="row g-2 align-items-end">
+        <div class="col-12 col-sm-4 col-lg-3">
+          <label for="report-status" class="form-label small mb-1">Students to include</label>
+          <select id="report-status" class="form-select form-select-sm">
+            <option value="">All students</option>
+            <option value="CLEARED">Cleared only</option>
+            <option value="HOLD">On hold only</option>
+          </select>
+        </div>
+        <div class="col-12 col-sm-4 col-lg-3">
+          <label for="report-masked" class="form-label small mb-1">Student IDs</label>
+          <select id="report-masked" class="form-select form-select-sm">
+            <option value="true">Masked (recommended for posting)</option>
+            <option value="false">Full student numbers</option>
+          </select>
+        </div>
+        <div class="col-12 col-lg-auto d-flex flex-wrap gap-2">
+          <button type="button" class="btn btn-hub btn-sm" id="report-download-csv">Download CSV</button>
+          <button type="button" class="btn btn-outline-secondary btn-sm" id="report-download-json">Download JSON</button>
+          <button type="button" class="btn btn-outline-secondary btn-sm" id="report-download-xml">Download XML</button>
+        </div>
+      </div>
+      <div id="report-message" class="small text-muted mt-2 mb-0 d-none" role="status"></div>
+      <div id="report-error" class="alert alert-danger mt-2 mb-0 d-none" role="alert"></div>
+    </div>
+  </div>
+
+  <div class="card hub-card shadow-sm">
+    <div class="card-body p-4">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+        <div class="d-flex flex-wrap gap-2" id="admin-tabs" role="group" aria-label="Admin data"></div>
+        <button type="button" class="btn btn-outline-secondary btn-sm" id="admin-refresh">Refresh</button>
+      </div>
+      <form id="admin-filters" class="row g-2 mb-3" novalidate></form>
+      <p class="text-muted" id="admin-count" role="status"></p>
+      <div id="admin-error" class="alert alert-danger d-none" role="alert"></div>
+      <p id="admin-empty" class="d-none mb-0">Nothing to show.</p>
+      <div class="table-responsive">
+        <table class="table table-sm align-middle d-none" id="admin-table"><thead id="admin-head"></thead><tbody id="admin-body"></tbody></table>
+      </div>
+      <div class="d-flex justify-content-between align-items-center">
+        <button type="button" class="btn btn-outline-secondary btn-sm" id="admin-prev">Previous</button>
+        <span class="small text-muted" id="admin-page"></span>
+        <button type="button" class="btn btn-outline-secondary btn-sm" id="admin-next">Next</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+{# Student dashboard (Step 18 & Step 23). Filled in by home.js from GET /api/clearance/<student_id>. #}
+<section id="student-dashboard" class="d-none" aria-labelledby="dash-title">
+  <div class="card hub-card shadow-sm mb-4">
+    <div class="card-body p-4">
+      <div class="d-flex flex-wrap justify-content-between align-items-start gap-3">
+        <div>
+          <h1 class="h4 mb-1" id="dash-title"></h1>
+          <p class="text-muted mb-0" id="dash-sub"></p>
+        </div>
+        <div class="text-md-end">
+          <div class="text-muted small mb-1">Overall clearance</div>
+          <span id="overall-badge" class="status-badge" role="status"></span>
+        </div>
+      </div>
+      <p class="mt-3 mb-0" id="overall-message"></p>
+    </div>
+  </div>
+
+  {# Signed clearance slip + QR code (Step 23, R15 & R4). Shown only when overall_status is CLEARED. #}
+  <div id="slip-card" class="card hub-card shadow-sm mb-4 d-none" aria-labelledby="slip-title">
+    <div class="card-body p-4">
+      <div class="row g-4 align-items-center">
+        <div class="col-12 col-md-auto text-center">
+          <div id="slip-qr" class="p-2 bg-white border rounded d-inline-block"></div>
+        </div>
+        <div class="col-12 col-md">
+          <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+            <div>
+              <h2 class="h5 mb-1" id="slip-title">Official Digital Clearance Slip</h2>
+              <p class="text-muted small mb-0" id="slip-meta"></p>
+            </div>
+            <span class="badge text-bg-success" id="slip-code"></span>
+          </div>
+          <p class="small text-muted mb-2">Present this QR code or signed verification token at any office counter to verify your clearance.</p>
+          <label for="slip-token" class="form-label small mb-1">Signed verification token</label>
+          <div class="input-group input-group-sm mb-2">
+            <input type="text" class="form-control font-monospace" id="slip-token" readonly>
+            <button type="button" class="btn btn-outline-secondary" id="slip-copy">Copy token</button>
+            <button type="button" class="btn btn-hub" id="slip-print">Print slip</button>
+          </div>
+          <p class="small text-muted mb-0" id="slip-copy-status" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="h5 mb-3">Your offices</h2>
+  <div class="row g-3" id="office-cards"></div>
+
+  <div class="d-flex align-items-center justify-content-between mt-3">
+    <span id="checked-at" class="small text-muted"></span>
+    <button type="button" class="btn btn-outline-secondary btn-sm" id="refresh-button">Refresh</button>
+  </div>
+</section>
+
+{# Staff dashboard (Step 19 & Step 23). Filled in by staff.js. #}
+<section id="staff-dashboard" class="d-none" aria-labelledby="staff-title">
+  <div class="card hub-card shadow-sm mb-4">
+    <div class="card-body p-4">
+      <h1 class="h4 mb-1" id="staff-title"></h1>
+      <p class="text-muted mb-0" id="staff-sub"></p>
+    </div>
+  </div>
+
+  <div class="card hub-card shadow-sm mb-4">
+    <div class="card-body p-4">
+      <h2 class="h5 mb-3">Look up a student</h2>
+      <form id="lookup-form" class="row g-2" novalidate>
+        <div class="col-12 col-sm">
+          <label for="lookup-id" class="visually-hidden">Student number</label>
+          <input type="text" class="form-control" id="lookup-id" placeholder="Student number, e.g. 2026-12345"
+                 maxlength="10" autocomplete="off" inputmode="numeric">
+        </div>
+        <div class="col-12 col-sm-auto"><button type="submit" class="btn btn-hub w-100">Look up</button></div>
+      </form>
+      <div id="lookup-error" class="alert alert-danger d-none mt-3 mb-0" role="alert"></div>
+    </div>
+  </div>
+
+  <div id="student-panel" class="d-none mb-4">
+    <div class="card hub-card shadow-sm mb-3">
+      <div class="card-body p-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-start gap-3">
+          <div>
+            <h2 class="h4 mb-1" id="sp-title"></h2>
+            <p class="text-muted mb-0" id="sp-sub"></p>
+          </div>
+          <div class="text-md-end">
+            <div class="text-muted small mb-1">Overall clearance</div>
+            <span id="sp-badge" class="status-badge" role="status"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row g-3 mb-3" id="sp-cards"></div>
+
+    <div class="card hub-card shadow-sm">
+      <div class="card-body p-4">
+        <h3 class="h6 mb-3" id="actions-title"></h3>
+        <div class="d-flex flex-wrap gap-2">
+          <button type="button" class="btn btn-hub" id="btn-signoff">Sign off</button>
+          <button type="button" class="btn btn-outline-danger" id="btn-hold">Place hold</button>
+        </div>
+
+        <div id="action-panel" class="action-panel d-none mt-3">
+          <p id="action-text" class="mb-3"></p>
+          <div id="reason-group" class="mb-3 d-none">
+            <label for="hold-reason" class="form-label">Reason (shown to the student, up to 200 characters)</label>
+            <textarea class="form-control" id="hold-reason" rows="2" maxlength="200"></textarea>
+          </div>
+          <div id="action-error" class="alert alert-danger d-none" role="alert"></div>
+          <div class="d-flex gap-2">
+            <button type="button" class="btn btn-hub" id="action-confirm">Confirm</button>
+            <button type="button" class="btn btn-outline-secondary" id="action-cancel">Cancel</button>
+          </div>
+        </div>
+        <div id="action-success" class="alert alert-success d-none mt-3 mb-0" role="status"></div>
+      </div>
+    </div>
+  </div>
+
+  {# Clearance slip verification card (Step 23, R15) #}
+  <div class="card hub-card shadow-sm mb-4" id="slip-verify-card">
+    <div class="card-body p-4">
+      <h2 class="h5 mb-1">Verify a clearance slip</h2>
+      <p class="text-muted small mb-3">Paste or scan a student's signed clearance token to verify authenticity and current status.</p>
+      <form id="verify-slip-form" class="row g-2" novalidate>
+        <div class="col-12 col-sm">
+          <label for="verify-slip-token" class="visually-hidden">Signed slip token</label>
+          <input type="text" class="form-control font-monospace" id="verify-slip-token"
+                 placeholder="Paste signed slip token..." maxlength="480" autocomplete="off">
+        </div>
+        <div class="col-12 col-sm-auto">
+          <button type="submit" class="btn btn-hub w-100" id="verify-slip-btn">Verify slip</button>
+        </div>
+      </form>
+      <div id="verify-slip-result" class="alert d-none mt-3 mb-0" role="status">
+        <div class="fw-bold" id="verify-slip-heading"></div>
+        <div class="small mt-1" id="verify-slip-detail"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card hub-card shadow-sm">
+    <div class="card-body p-4">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+        <h2 class="h5 mb-0">Students on hold at your office</h2>
+        <button type="button" class="btn btn-outline-secondary btn-sm" id="holds-refresh">Refresh</button>
+      </div>
+      <p class="text-muted" id="holds-count"></p>
+      <div id="holds-error" class="alert alert-danger d-none" role="alert"></div>
+      <p id="holds-empty" class="d-none mb-0">Nobody is on hold at your office.</p>
+      <div class="table-responsive">
+        <table class="table align-middle d-none" id="holds-table">
+          <thead><tr><th scope="col">Student no.</th><th scope="col">Name</th><th scope="col">Reason</th><th scope="col"><span class="visually-hidden">Open</span></th></tr></thead>
+          <tbody id="holds-body"></tbody>
+        </table>
+      </div>
+      <div class="d-flex justify-content-between align-items-center">
+        <button type="button" class="btn btn-outline-secondary btn-sm" id="holds-prev">Previous</button>
+        <span class="small text-muted" id="holds-page"></span>
+        <button type="button" class="btn btn-outline-secondary btn-sm" id="holds-next">Next</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<template id="hold-row-template">
+  <tr>
+    <td class="hr-id text-nowrap"></td>
+    <td class="hr-name"></td>
+    <td class="hr-reason"></td>
+    <td class="text-end"><button type="button" class="btn btn-sm btn-outline-secondary hr-open">Open</button></td>
+  </tr>
+</template>
+
+<template id="office-card-template">
+  <div class="col-12 col-md-4">
+    <div class="card hub-card office-card h-100 shadow-sm">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+          <h3 class="h6 mb-0 office-name"></h3>
+          <span class="status-badge status-badge-sm office-status"></span>
+        </div>
+        <p class="office-reason mb-2"></p>
+        <p class="small text-muted mb-0 office-updated"></p>
+      </div>
+    </div>
+  </div>
+</template>
+
+<div id="home-error" class="alert alert-danger d-none" role="alert"></div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/view.js') }}"></script>
+<script src="{{ url_for('static', filename='js/staff.js') }}"></script>
+<script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+<script src="{{ url_for('static', filename='js/home.js') }}"></script>
+{% endblock %}

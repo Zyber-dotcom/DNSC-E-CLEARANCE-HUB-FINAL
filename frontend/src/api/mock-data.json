@@ -1,0 +1,1868 @@
+{
+ "students": [
+  {
+   "student_id": "2023-13093",
+   "name": "Mendoza, Kevin L.",
+   "program_code": "AGRI",
+   "year_level": 4,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 3,200.25",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 3,200.25"
+    }
+   ]
+  },
+  {
+   "student_id": "2023-20570",
+   "name": "Lim, Princess L.",
+   "program_code": "CRIM",
+   "year_level": 4,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "unpaid library fine of PHP 10.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "unpaid library fine of PHP 10.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2023-21256",
+   "name": "Salazar, Rhea A.",
+   "program_code": "CRIM",
+   "year_level": 4,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 25.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 3,200.25",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 25.00"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 3,200.25"
+    }
+   ]
+  },
+  {
+   "student_id": "2023-24935",
+   "name": "Reyes, Vincent R.",
+   "program_code": "EDMATH",
+   "year_level": 4,
+   "registrar_status": "ENROLLED",
+   "overall_status": "CLEARED",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": []
+  },
+  {
+   "student_id": "2023-25851",
+   "name": "Morales, Paolo G.",
+   "program_code": "EDMATH",
+   "year_level": 4,
+   "registrar_status": "ENROLLED",
+   "overall_status": "CLEARED",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": []
+  },
+  {
+   "student_id": "2023-31976",
+   "name": "Aquino, Jose E.",
+   "program_code": "IT",
+   "year_level": 4,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 3,200.25",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 3,200.25"
+    }
+   ]
+  },
+  {
+   "student_id": "2023-38239",
+   "name": "Mendoza, Ana A.",
+   "program_code": "IS",
+   "year_level": 4,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 3,200.25",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 3,200.25"
+    }
+   ]
+  },
+  {
+   "student_id": "2023-38427",
+   "name": "Pascual, Carla D.",
+   "program_code": "IS",
+   "year_level": 4,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 1,500.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 1,500.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2023-59928",
+   "name": "Morales, Rhea B.",
+   "program_code": "AGRI",
+   "year_level": 4,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 1,500.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 1,500.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2023-65779",
+   "name": "Aquino, Angelica S.",
+   "program_code": "AGRI",
+   "year_level": 4,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 10,450.50",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 10,450.50"
+    }
+   ]
+  },
+  {
+   "student_id": "2023-75691",
+   "name": "Morales, Mark D.",
+   "program_code": "IT",
+   "year_level": 4,
+   "registrar_status": "ENROLLED",
+   "overall_status": "CLEARED",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": []
+  },
+  {
+   "student_id": "2023-85055",
+   "name": "Castillo, Jerome M.",
+   "program_code": "CRIM",
+   "year_level": 4,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 3,200.25",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 3,200.25"
+    }
+   ]
+  },
+  {
+   "student_id": "2024-24265",
+   "name": "Villanueva, Ana P.",
+   "program_code": "CRIM",
+   "year_level": 3,
+   "registrar_status": "ENROLLED",
+   "overall_status": "CLEARED",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": []
+  },
+  {
+   "student_id": "2024-25052",
+   "name": "Villanueva, Angelica E.",
+   "program_code": "IT",
+   "year_level": 3,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 3,200.25",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 3,200.25"
+    }
+   ]
+  },
+  {
+   "student_id": "2024-26826",
+   "name": "Dela Cruz, Ramil M.",
+   "program_code": "AGRI",
+   "year_level": 3,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 25.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 25.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2024-33361",
+   "name": "Salazar, Princess R.",
+   "program_code": "IT",
+   "year_level": 3,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 9,200.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 9,200.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2024-41355",
+   "name": "Santos, Kristine P.",
+   "program_code": "EDMATH",
+   "year_level": 3,
+   "registrar_status": "ENROLLED",
+   "overall_status": "CLEARED",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": []
+  },
+  {
+   "student_id": "2024-45481",
+   "name": "Dela Cruz, Mark C.",
+   "program_code": "IS",
+   "year_level": 3,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 5.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 5.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2024-46072",
+   "name": "Santos, Rhea D.",
+   "program_code": "EDMATH",
+   "year_level": 3,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 25.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 1,500.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 25.00"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 1,500.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2024-57136",
+   "name": "Salazar, Vincent B.",
+   "program_code": "IT",
+   "year_level": 3,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 9,200.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 9,200.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2024-65007",
+   "name": "Gonzales, Vincent S.",
+   "program_code": "AGRI",
+   "year_level": 3,
+   "registrar_status": "ENROLLED",
+   "overall_status": "CLEARED",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": []
+  },
+  {
+   "student_id": "2024-87679",
+   "name": "Gonzales, Joy D.",
+   "program_code": "EDMATH",
+   "year_level": 3,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 9,200.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 9,200.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2024-90510",
+   "name": "Pascual, Juan C.",
+   "program_code": "IS",
+   "year_level": 3,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 10.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 10.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2024-95243",
+   "name": "Reyes, Kevin E.",
+   "program_code": "CRIM",
+   "year_level": 3,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 1,500.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 1,500.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2025-24758",
+   "name": "Villanueva, Paolo M.",
+   "program_code": "AGRI",
+   "year_level": 2,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 3,200.25",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 3,200.25"
+    }
+   ]
+  },
+  {
+   "student_id": "2025-29266",
+   "name": "Bautista, Kevin P.",
+   "program_code": "EDMATH",
+   "year_level": 2,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 10,450.50",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 10,450.50"
+    }
+   ]
+  },
+  {
+   "student_id": "2025-35657",
+   "name": "Morales, Joy P.",
+   "program_code": "CRIM",
+   "year_level": 2,
+   "registrar_status": "ENROLLED",
+   "overall_status": "CLEARED",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": []
+  },
+  {
+   "student_id": "2025-38684",
+   "name": "Villanueva, Kristine S.",
+   "program_code": "AGRI",
+   "year_level": 2,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "unpaid library fine of PHP 10.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "unpaid library fine of PHP 10.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2025-40073",
+   "name": "Flores, Maria E.",
+   "program_code": "AGRI",
+   "year_level": 2,
+   "registrar_status": "ENROLLED",
+   "overall_status": "CLEARED",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": []
+  },
+  {
+   "student_id": "2025-53897",
+   "name": "Ramos, Paolo R.",
+   "program_code": "CRIM",
+   "year_level": 2,
+   "registrar_status": "ENROLLED",
+   "overall_status": "CLEARED",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": []
+  },
+  {
+   "student_id": "2025-81367",
+   "name": "Morales, Ana C.",
+   "program_code": "EDMATH",
+   "year_level": 2,
+   "registrar_status": "LOA",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50"
+    }
+   ]
+  },
+  {
+   "student_id": "2025-93355",
+   "name": "Flores, Nicole R.",
+   "program_code": "IS",
+   "year_level": 2,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 10,450.50",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 10,450.50"
+    }
+   ]
+  },
+  {
+   "student_id": "2026-19950",
+   "name": "Aquino, Juan E.",
+   "program_code": "IT",
+   "year_level": 1,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "2 unreturned book(s)",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "2 unreturned book(s)"
+    }
+   ]
+  },
+  {
+   "student_id": "2026-29417",
+   "name": "Navarro, Mark D.",
+   "program_code": "EDMATH",
+   "year_level": 1,
+   "registrar_status": "ENROLLED",
+   "overall_status": "CLEARED",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": []
+  },
+  {
+   "student_id": "2026-34608",
+   "name": "Ramos, Kristine D.",
+   "program_code": "EDMATH",
+   "year_level": 1,
+   "registrar_status": "ENROLLED",
+   "overall_status": "CLEARED",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": []
+  },
+  {
+   "student_id": "2026-45942",
+   "name": "Aquino, Ana L.",
+   "program_code": "CRIM",
+   "year_level": 1,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 10,450.50",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 10,450.50"
+    }
+   ]
+  },
+  {
+   "student_id": "2026-52526",
+   "name": "Torres, John Lloyd M.",
+   "program_code": "CRIM",
+   "year_level": 1,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "1 unreturned book(s)",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 12,000.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "1 unreturned book(s)"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 12,000.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2026-55058",
+   "name": "Pascual, Mae A.",
+   "program_code": "IS",
+   "year_level": 1,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 1,500.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 1,500.00"
+    }
+   ]
+  },
+  {
+   "student_id": "2026-61130",
+   "name": "Ramos, Joy G.",
+   "program_code": "CRIM",
+   "year_level": 1,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "HOLD",
+     "reason": "1 unreturned book(s)",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "reason": "1 unreturned book(s)"
+    }
+   ]
+  },
+  {
+   "student_id": "2026-94256",
+   "name": "Mendoza, Juan C.",
+   "program_code": "CRIM",
+   "year_level": 1,
+   "registrar_status": "ENROLLED",
+   "overall_status": "HOLD",
+   "offices": [
+    {
+     "office_code": "LIBRARY",
+     "office_name": "Library",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "status": "HOLD",
+     "reason": "unpaid balance of PHP 1,500.00",
+     "has_record": true,
+     "source": "IMPORT",
+     "updated_at": "2026-11-25T04:19:47Z"
+    },
+    {
+     "office_code": "STUDENT_AFFAIRS",
+     "office_name": "Student Affairs",
+     "status": "CLEARED",
+     "reason": null,
+     "has_record": false,
+     "source": null,
+     "updated_at": null
+    }
+   ],
+   "holds": [
+    {
+     "office_code": "ACCOUNTING",
+     "office_name": "Accounting / Cashier",
+     "reason": "unpaid balance of PHP 1,500.00"
+    }
+   ]
+  }
+ ],
+ "imports": [
+  {
+   "batch_id": 2,
+   "source": "LIBRARY",
+   "file_name": "library_export_2026-11-20.xml",
+   "file_sha256": "4a6d47b651f8552f028272d8474d24075efae93a8229ae66f9d3e1e8f08def4b",
+   "total_records": 29,
+   "accepted_count": 25,
+   "rejected_count": 4,
+   "imported_at": "2026-11-25T04:19:47Z"
+  },
+  {
+   "batch_id": 1,
+   "source": "ACCOUNTING",
+   "file_name": "accounting_balances_2026-11-20.csv",
+   "file_sha256": "d464bc2aedae6f60692f41a66deca3f5ba4114a19fb80f0341ee3bc52ad44daf",
+   "total_records": 42,
+   "accepted_count": 40,
+   "rejected_count": 2,
+   "imported_at": "2026-11-25T04:19:47Z"
+  }
+ ],
+ "rejects": [
+  {
+   "reject_id": 6,
+   "batch_id": 2,
+   "row_ref": "LIB-0029",
+   "reason": "DUPLICATE_STUDENT: 2023-59928 already imported from card LIB-0001; NEGATIVE_FINE: fine -5.00 is negative",
+   "raw_data": "{\"card\": \"LIB-0029\", \"name\": \"MORALES, Rhea B.\", \"studentNo\": \"2023-59928\", \"program\": \"BSA\", \"yearLevel\": \"4\", \"email\": \"rhea.morales@dnsc.edu.ph\", \"lastBorrowed\": \"10/20/2026\", \"unreturnedBooks\": \"0\", \"unpaidFines\": \"-5.00\"}",
+   "logged_at": "2026-11-25T04:19:47Z"
+  },
+  {
+   "reject_id": 5,
+   "batch_id": 2,
+   "row_ref": "LIB-0028",
+   "reason": "NOT_IN_REGISTRAR: 2024-99999 is not in the Registrar masterlist; UNKNOWN_PROGRAM: program 'BSHM' is not a known program; BAD_DATE: date '31/09/2026' is not a real MM/DD/YYYY date",
+   "raw_data": "{\"card\": \"LIB-0028\", \"name\": \"TORRES, Ana B.\", \"studentNo\": \"2024-99999\", \"program\": \"BSHM\", \"yearLevel\": \"3\", \"email\": \"ana.torres@dnsc.edu.ph\", \"lastBorrowed\": \"31/09/2026\", \"unreturnedBooks\": \"0\", \"unpaidFines\": \"15.00\"}",
+   "logged_at": "2026-11-25T04:19:47Z"
+  },
+  {
+   "reject_id": 4,
+   "batch_id": 2,
+   "row_ref": "LIB-0027",
+   "reason": "BAD_STUDENT_ID: student number '2026-1234' is not like 2026-12345",
+   "raw_data": "{\"card\": \"LIB-0027\", \"name\": \"CRUZ, Ella M.\", \"studentNo\": \"2026-1234\", \"program\": \"BSIT\", \"yearLevel\": \"1\", \"email\": \"ella.cruz@dnsc.edu.ph\", \"lastBorrowed\": \"09/15/2026\", \"unreturnedBooks\": \"1\", \"unpaidFines\": \"0.00\"}",
+   "logged_at": "2026-11-25T04:19:47Z"
+  },
+  {
+   "reject_id": 3,
+   "batch_id": 2,
+   "row_ref": "LIB-0026",
+   "reason": "NOT_IN_REGISTRAR: 2025-77777 is not in the Registrar masterlist; BAD_NAME: name 'PASCUAL Ramil' is not like 'LAST, First M.'",
+   "raw_data": "{\"card\": \"LIB-0026\", \"name\": \"PASCUAL Ramil\", \"studentNo\": \"2025-77777\", \"program\": \"BSIT\", \"yearLevel\": \"2\", \"email\": \"ramil.pascual@dnsc.edu.ph\", \"lastBorrowed\": \"09/10/2026\", \"unreturnedBooks\": \"0\", \"unpaidFines\": \"0.00\"}",
+   "logged_at": "2026-11-25T04:19:47Z"
+  },
+  {
+   "reject_id": 2,
+   "batch_id": 1,
+   "row_ref": "line 43",
+   "reason": "DUPLICATE_STUDENT: 2024-45481 already imported from line 4; BAD_NAME: name 'dup row' is not like 'Last, First'; BAD_AMOUNT: Paid 'abc' is not a valid amount; BAD_AMOUNT: Balance 'x' is not a valid amount; BAD_DATE: date '2026-13-01' is not a real YYYY-MM-DD date",
+   "raw_data": "{\"line\": 43, \"StudentNo\": \"2024-45481\", \"Name\": \"dup row\", \"Term\": \"1S 2026-2027\", \"Assessed\": \"9,200.00\", \"Paid\": \"abc\", \"Balance\": \"x\", \"LastPaymentDate\": \"2026-13-01\"}",
+   "logged_at": "2026-11-25T04:19:47Z"
+  },
+  {
+   "reject_id": 1,
+   "batch_id": 1,
+   "row_ref": "line 42",
+   "reason": "NOT_IN_REGISTRAR: 2023-55555 is not in the Registrar masterlist",
+   "raw_data": "{\"line\": 42, \"StudentNo\": \"2023-55555\", \"Name\": \"Ghost, Student\", \"Term\": \"1S 2026-2027\", \"Assessed\": \"9,200.00\", \"Paid\": \"0.00\", \"Balance\": \"9,200.00\", \"LastPaymentDate\": \"\"}",
+   "logged_at": "2026-11-25T04:19:47Z"
+  }
+ ],
+ "deadline": {
+  "label": "Clearance period",
+  "start_date": "2026-11-23",
+  "working_days": 10,
+  "deadline_date": "2026-12-09",
+  "deadline_weekday": "Wednesday",
+  "today": "2026-11-25",
+  "status": "OPEN",
+  "working_days_remaining": 8,
+  "working_days_overdue": 0,
+  "skipped_holidays": [
+   {
+    "date": "2026-11-30",
+    "name": "Bonifacio Day"
+   },
+   {
+    "date": "2026-12-08",
+    "name": "Feast of the Immaculate Conception of Mary"
+   }
+  ],
+  "holidays": [
+   {"date": "2026-01-01", "name": "New Year's Day", "kind": "REGULAR"},
+   {"date": "2026-02-17", "name": "Chinese New Year", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2026-03-20", "name": "Eid'l Fitr", "kind": "REGULAR"},
+   {"date": "2026-04-02", "name": "Maundy Thursday", "kind": "REGULAR"},
+   {"date": "2026-04-03", "name": "Good Friday", "kind": "REGULAR"},
+   {"date": "2026-04-04", "name": "Black Saturday", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2026-04-09", "name": "Araw ng Kagitingan", "kind": "REGULAR"},
+   {"date": "2026-05-01", "name": "Labor Day", "kind": "REGULAR"},
+   {"date": "2026-05-27", "name": "Eid'l Adha", "kind": "REGULAR"},
+   {"date": "2026-06-12", "name": "Independence Day", "kind": "REGULAR"},
+   {"date": "2026-08-21", "name": "Ninoy Aquino Day", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2026-08-31", "name": "National Heroes Day", "kind": "REGULAR"},
+   {"date": "2026-11-01", "name": "All Saints' Day", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2026-11-02", "name": "All Souls' Day", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2026-11-30", "name": "Bonifacio Day", "kind": "REGULAR"},
+   {"date": "2026-12-08", "name": "Feast of the Immaculate Conception of Mary", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2026-12-24", "name": "Christmas Eve", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2026-12-25", "name": "Christmas Day", "kind": "REGULAR"},
+   {"date": "2026-12-30", "name": "Rizal Day", "kind": "REGULAR"},
+   {"date": "2026-12-31", "name": "Last Day of the Year", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2027-01-01", "name": "New Year's Day", "kind": "REGULAR"},
+   {"date": "2027-02-06", "name": "Chinese New Year", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2027-03-25", "name": "Maundy Thursday", "kind": "REGULAR"},
+   {"date": "2027-03-26", "name": "Good Friday", "kind": "REGULAR"},
+   {"date": "2027-03-27", "name": "Black Saturday", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2027-04-09", "name": "Araw ng Kagitingan", "kind": "REGULAR"},
+   {"date": "2027-05-01", "name": "Labor Day", "kind": "REGULAR"},
+   {"date": "2027-06-12", "name": "Independence Day", "kind": "REGULAR"},
+   {"date": "2027-08-21", "name": "Ninoy Aquino Day", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2027-08-30", "name": "National Heroes Day", "kind": "REGULAR"},
+   {"date": "2027-11-01", "name": "All Saints' Day", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2027-11-02", "name": "All Souls' Day", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2027-11-30", "name": "Bonifacio Day", "kind": "REGULAR"},
+   {"date": "2027-12-08", "name": "Feast of the Immaculate Conception of Mary", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2027-12-24", "name": "Christmas Eve", "kind": "SPECIAL_NON_WORKING"},
+   {"date": "2027-12-25", "name": "Christmas Day", "kind": "REGULAR"},
+   {"date": "2027-12-30", "name": "Rizal Day", "kind": "REGULAR"},
+   {"date": "2027-12-31", "name": "Last Day of the Year", "kind": "SPECIAL_NON_WORKING"}
+  ],
+  "note": "The deadline date must be a working day (Monday–Friday, excluding Philippine holidays).",
+  "warnings": []
+ }
+}

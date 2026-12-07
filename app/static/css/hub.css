@@ -1,0 +1,45 @@
+/* DNSC e-Clearance Hub: small theme on top of Bootstrap. */
+
+/* Hidden sections must stay hidden even if the Bootstrap CDN cannot be reached (these are the same rules Bootstrap has). */
+.d-none { display: none !important; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+:root {
+  --hub-green: #1f6f4a;
+  --hub-green-dark: #165339;
+  --hub-bg: #f3f6f4;
+}
+.hub-body { background: var(--hub-bg); min-height: 100vh; display: flex; flex-direction: column; }
+.hub-header { background: var(--hub-green-dark); }
+.hub-brand { color: #fff; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: .6rem; }
+.hub-brand:hover { color: #fff; }
+.hub-brand-mark { display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem;
+  border-radius: .5rem; background: #fff; color: var(--hub-green-dark); font-weight: 700; }
+.hub-main { flex: 1; padding-top: 2.5rem; padding-bottom: 2.5rem; }
+.hub-card { border: 0; border-radius: .75rem; }
+.hub-footer { color: #5b6b63; }
+.btn-hub { background: var(--hub-green); border-color: var(--hub-green); color: #fff; }
+.btn-hub:hover, .btn-hub:focus { background: var(--hub-green-dark); border-color: var(--hub-green-dark); color: #fff; }
+.btn-hub:disabled { background: var(--hub-green); border-color: var(--hub-green); opacity: .7; }
+
+/* Student dashboard (Step 18). The words CLEARED / ON HOLD are always shown, so colour is never the only signal. */
+.status-badge { display: inline-block; padding: .45rem 1rem; border-radius: 2rem; font-weight: 700; font-size: 1.15rem; letter-spacing: .03em; }
+.status-badge-sm { padding: .2rem .65rem; font-size: .8rem; }
+.status-cleared { background: #d9f0e3; color: #0f5132; border: 1px solid #a3cfbb; }
+.status-hold { background: #fbe1e3; color: #842029; border: 1px solid #f1aeb5; }
+.status-warning { background: #fff3cd; color: #664d03; border: 1px solid #ffe69c; }
+.status-unknown { background: #e9ecef; color: #495057; border: 1px solid #ced4da; }
+.office-card { border-left: .35rem solid #ced4da; }
+.office-card.office-cleared { border-left-color: #198754; }
+.office-card.office-hold { border-left-color: #dc3545; }
+.office-reason { overflow-wrap: anywhere; }
+
+/* Staff dashboard (Step 19) */
+.office-card.office-mine { box-shadow: 0 0 0 2px var(--hub-green) !important; }
+.action-panel { border: 1px solid #ced4da; border-radius: .5rem; background: #f8faf9; padding: 1rem; }
+
+/* Admin dashboard (Step 20) */
+.summary-tile { background: #fff; border-radius: .75rem; padding: 1rem; box-shadow: 0 .125rem .25rem rgba(0,0,0,.075); height: 100%; }
+.summary-number { font-size: 1.75rem; font-weight: 700; color: var(--hub-green-dark); line-height: 1.1; }
+.summary-label { font-size: .8rem; color: #5b6b63; }
+.admin-tab { border: 1px solid #ced4da; background: #fff; color: #212529; }
+.admin-tab.active { background: var(--hub-green); border-color: var(--hub-green); color: #fff; }

@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Log in - DNSC e-Clearance Hub{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-12 col-sm-10 col-md-7 col-lg-5">
+    <div class="card hub-card shadow-sm">
+      <div class="card-body p-4">
+        <h1 class="h4 mb-1">Log in</h1>
+        <p class="text-muted mb-4">Check your clearance status, or sign off students if you are office staff.</p>
+
+        <div id="login-error" class="alert alert-danger d-none" role="alert" aria-live="assertive"></div>
+
+        <form id="login-form" novalidate>
+          <div class="mb-3">
+            <label for="username" class="form-label">Username</label>
+            <input type="text" class="form-control" id="username" name="username" autocomplete="username"
+                   maxlength="30" autocapitalize="none" spellcheck="false" required autofocus>
+            <div class="invalid-feedback">Enter your username (3-30 letters, digits, _ or .).</div>
+          </div>
+          <div class="mb-4">
+            <label for="password" class="form-label">Password</label>
+            <div class="input-group">
+              <input type="password" class="form-control" id="password" name="password" autocomplete="current-password"
+                     maxlength="200" required>
+              <button class="btn btn-outline-secondary" type="button" id="toggle-password" aria-controls="password" aria-pressed="false">Show</button>
+              <div class="invalid-feedback">Enter your password.</div>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-hub w-100" id="login-button">
+            <span class="spinner-border spinner-border-sm d-none" id="login-spinner" aria-hidden="true"></span>
+            <span id="login-label">Log in</span>
+          </button>
+        </form>
+      </div>
+    </div>
+    <p class="text-center text-muted small mt-3">Your session ends after 60 minutes or when you log out.</p>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/login.js') }}"></script>
+{% endblock %}

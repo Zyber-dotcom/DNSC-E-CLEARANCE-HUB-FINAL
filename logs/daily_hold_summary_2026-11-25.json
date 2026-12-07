@@ -1,0 +1,275 @@
+{
+  "report": "DNSC e-Clearance Hub - Daily Students on HOLD Summary",
+  "date": "2026-11-25",
+  "generated_at": "2026-11-25T02:40:06Z",
+  "summary": {
+    "students": 40,
+    "cleared": 12,
+    "hold": 28,
+    "holds_by_office": {
+      "LIBRARY": 14,
+      "ACCOUNTING": 20,
+      "STUDENT_AFFAIRS": 0
+    }
+  },
+  "offices": [
+    {
+      "office_code": "LIBRARY",
+      "office_name": "Library",
+      "hold_count": 14,
+      "students": [
+        {
+          "student_id": "2023-13093",
+          "name": "Mendoza, Kevin L.",
+          "program_code": "AGRI",
+          "year_level": 4,
+          "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50"
+        },
+        {
+          "student_id": "2023-20570",
+          "name": "Lim, Princess L.",
+          "program_code": "CRIM",
+          "year_level": 4,
+          "reason": "unpaid library fine of PHP 10.00"
+        },
+        {
+          "student_id": "2023-21256",
+          "name": "Salazar, Rhea A.",
+          "program_code": "CRIM",
+          "year_level": 4,
+          "reason": "1 unreturned book(s); unpaid library fine of PHP 25.00"
+        },
+        {
+          "student_id": "2024-26826",
+          "name": "Dela Cruz, Ramil M.",
+          "program_code": "AGRI",
+          "year_level": 3,
+          "reason": "1 unreturned book(s); unpaid library fine of PHP 25.00"
+        },
+        {
+          "student_id": "2024-33361",
+          "name": "Salazar, Princess R.",
+          "program_code": "IT",
+          "year_level": 3,
+          "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50"
+        },
+        {
+          "student_id": "2024-45481",
+          "name": "Dela Cruz, Mark C.",
+          "program_code": "IS",
+          "year_level": 3,
+          "reason": "1 unreturned book(s); unpaid library fine of PHP 5.00"
+        },
+        {
+          "student_id": "2024-87679",
+          "name": "Gonzales, Joy D.",
+          "program_code": "EDMATH",
+          "year_level": 3,
+          "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50"
+        },
+        {
+          "student_id": "2024-90510",
+          "name": "Pascual, Juan C.",
+          "program_code": "IS",
+          "year_level": 3,
+          "reason": "1 unreturned book(s); unpaid library fine of PHP 10.00"
+        },
+        {
+          "student_id": "2025-29266",
+          "name": "Bautista, Kevin P.",
+          "program_code": "EDMATH",
+          "year_level": 2,
+          "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50"
+        },
+        {
+          "student_id": "2025-38684",
+          "name": "Villanueva, Kristine S.",
+          "program_code": "AGRI",
+          "year_level": 2,
+          "reason": "unpaid library fine of PHP 10.00"
+        },
+        {
+          "student_id": "2025-81367",
+          "name": "Morales, Ana C.",
+          "program_code": "EDMATH",
+          "year_level": 2,
+          "reason": "1 unreturned book(s); unpaid library fine of PHP 40.50"
+        },
+        {
+          "student_id": "2026-19950",
+          "name": "Aquino, Juan E.",
+          "program_code": "IT",
+          "year_level": 1,
+          "reason": "2 unreturned book(s)"
+        },
+        {
+          "student_id": "2026-52526",
+          "name": "Torres, John Lloyd M.",
+          "program_code": "CRIM",
+          "year_level": 1,
+          "reason": "1 unreturned book(s)"
+        },
+        {
+          "student_id": "2026-61130",
+          "name": "Ramos, Joy G.",
+          "program_code": "CRIM",
+          "year_level": 1,
+          "reason": "1 unreturned book(s)"
+        }
+      ]
+    },
+    {
+      "office_code": "ACCOUNTING",
+      "office_name": "Accounting / Cashier",
+      "hold_count": 20,
+      "students": [
+        {
+          "student_id": "2023-13093",
+          "name": "Mendoza, Kevin L.",
+          "program_code": "AGRI",
+          "year_level": 4,
+          "reason": "unpaid balance of PHP 3,200.25"
+        },
+        {
+          "student_id": "2023-21256",
+          "name": "Salazar, Rhea A.",
+          "program_code": "CRIM",
+          "year_level": 4,
+          "reason": "unpaid balance of PHP 3,200.25"
+        },
+        {
+          "student_id": "2023-31976",
+          "name": "Aquino, Jose E.",
+          "program_code": "IT",
+          "year_level": 4,
+          "reason": "unpaid balance of PHP 3,200.25"
+        },
+        {
+          "student_id": "2023-38239",
+          "name": "Mendoza, Ana A.",
+          "program_code": "IS",
+          "year_level": 4,
+          "reason": "unpaid balance of PHP 3,200.25"
+        },
+        {
+          "student_id": "2023-38427",
+          "name": "Pascual, Carla D.",
+          "program_code": "IS",
+          "year_level": 4,
+          "reason": "unpaid balance of PHP 1,500.00"
+        },
+        {
+          "student_id": "2023-59928",
+          "name": "Morales, Rhea B.",
+          "program_code": "AGRI",
+          "year_level": 4,
+          "reason": "unpaid balance of PHP 1,500.00"
+        },
+        {
+          "student_id": "2023-65779",
+          "name": "Aquino, Angelica S.",
+          "program_code": "AGRI",
+          "year_level": 4,
+          "reason": "unpaid balance of PHP 10,450.50"
+        },
+        {
+          "student_id": "2023-85055",
+          "name": "Castillo, Jerome M.",
+          "program_code": "CRIM",
+          "year_level": 4,
+          "reason": "unpaid balance of PHP 3,200.25"
+        },
+        {
+          "student_id": "2024-25052",
+          "name": "Villanueva, Angelica E.",
+          "program_code": "IT",
+          "year_level": 3,
+          "reason": "unpaid balance of PHP 3,200.25"
+        },
+        {
+          "student_id": "2024-33361",
+          "name": "Salazar, Princess R.",
+          "program_code": "IT",
+          "year_level": 3,
+          "reason": "unpaid balance of PHP 9,200.00"
+        },
+        {
+          "student_id": "2024-57136",
+          "name": "Salazar, Vincent B.",
+          "program_code": "IT",
+          "year_level": 3,
+          "reason": "unpaid balance of PHP 9,200.00"
+        },
+        {
+          "student_id": "2024-87679",
+          "name": "Gonzales, Joy D.",
+          "program_code": "EDMATH",
+          "year_level": 3,
+          "reason": "unpaid balance of PHP 9,200.00"
+        },
+        {
+          "student_id": "2024-95243",
+          "name": "Reyes, Kevin E.",
+          "program_code": "CRIM",
+          "year_level": 3,
+          "reason": "unpaid balance of PHP 1,500.00"
+        },
+        {
+          "student_id": "2025-24758",
+          "name": "Villanueva, Paolo M.",
+          "program_code": "AGRI",
+          "year_level": 2,
+          "reason": "unpaid balance of PHP 3,200.25"
+        },
+        {
+          "student_id": "2025-29266",
+          "name": "Bautista, Kevin P.",
+          "program_code": "EDMATH",
+          "year_level": 2,
+          "reason": "unpaid balance of PHP 10,450.50"
+        },
+        {
+          "student_id": "2025-93355",
+          "name": "Flores, Nicole R.",
+          "program_code": "IS",
+          "year_level": 2,
+          "reason": "unpaid balance of PHP 10,450.50"
+        },
+        {
+          "student_id": "2026-45942",
+          "name": "Aquino, Ana L.",
+          "program_code": "CRIM",
+          "year_level": 1,
+          "reason": "unpaid balance of PHP 10,450.50"
+        },
+        {
+          "student_id": "2026-52526",
+          "name": "Torres, John Lloyd M.",
+          "program_code": "CRIM",
+          "year_level": 1,
+          "reason": "unpaid balance of PHP 12,000.00"
+        },
+        {
+          "student_id": "2026-55058",
+          "name": "Pascual, Mae A.",
+          "program_code": "IS",
+          "year_level": 1,
+          "reason": "unpaid balance of PHP 1,500.00"
+        },
+        {
+          "student_id": "2026-94256",
+          "name": "Mendoza, Juan C.",
+          "program_code": "CRIM",
+          "year_level": 1,
+          "reason": "unpaid balance of PHP 1,500.00"
+        }
+      ]
+    },
+    {
+      "office_code": "STUDENT_AFFAIRS",
+      "office_name": "Student Affairs",
+      "hold_count": 0,
+      "students": []
+    }
+  ]
+}

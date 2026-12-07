@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/*.db
+logs/*.log
+archive/*
+!archive/.gitkeep
+# Vue front end (source in frontend/, built site is committed in app/vue_dist/)
+frontend/node_modules/
+frontend/.env.local
+frontend/dist/

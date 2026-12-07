@@ -1,0 +1,48 @@
+DNSC e-Clearance Hub - Daily Students on HOLD Summary (2026-11-25)
+Generated at: 2026-11-25T02:40:06Z
+Total students: 40 | Overall CLEARED: 12 | Overall ON HOLD: 28
+============================================================================
+
+[Library (LIBRARY)] - 14 student(s) on HOLD
+----------------------------------------------------------------------------
+  - 2023-13093 | Mendoza, Kevin L. (AGRI-4) | 1 unreturned book(s); unpaid library fine of PHP 40.50
+  - 2023-20570 | Lim, Princess L. (CRIM-4) | unpaid library fine of PHP 10.00
+  - 2023-21256 | Salazar, Rhea A. (CRIM-4) | 1 unreturned book(s); unpaid library fine of PHP 25.00
+  - 2024-26826 | Dela Cruz, Ramil M. (AGRI-3) | 1 unreturned book(s); unpaid library fine of PHP 25.00
+  - 2024-33361 | Salazar, Princess R. (IT-3) | 1 unreturned book(s); unpaid library fine of PHP 40.50
+  - 2024-45481 | Dela Cruz, Mark C. (IS-3) | 1 unreturned book(s); unpaid library fine of PHP 5.00
+  - 2024-87679 | Gonzales, Joy D. (EDMATH-3) | 1 unreturned book(s); unpaid library fine of PHP 40.50
+  - 2024-90510 | Pascual, Juan C. (IS-3) | 1 unreturned book(s); unpaid library fine of PHP 10.00
+  - 2025-29266 | Bautista, Kevin P. (EDMATH-2) | 1 unreturned book(s); unpaid library fine of PHP 40.50
+  - 2025-38684 | Villanueva, Kristine S. (AGRI-2) | unpaid library fine of PHP 10.00
+  - 2025-81367 | Morales, Ana C. (EDMATH-2) | 1 unreturned book(s); unpaid library fine of PHP 40.50
+  - 2026-19950 | Aquino, Juan E. (IT-1) | 2 unreturned book(s)
+  - 2026-52526 | Torres, John Lloyd M. (CRIM-1) | 1 unreturned book(s)
+  - 2026-61130 | Ramos, Joy G. (CRIM-1) | 1 unreturned book(s)
+
+[Accounting / Cashier (ACCOUNTING)] - 20 student(s) on HOLD
+----------------------------------------------------------------------------
+  - 2023-13093 | Mendoza, Kevin L. (AGRI-4) | unpaid balance of PHP 3,200.25
+  - 2023-21256 | Salazar, Rhea A. (CRIM-4) | unpaid balance of PHP 3,200.25
+  - 2023-31976 | Aquino, Jose E. (IT-4) | unpaid balance of PHP 3,200.25
+  - 2023-38239 | Mendoza, Ana A. (IS-4) | unpaid balance of PHP 3,200.25
+  - 2023-38427 | Pascual, Carla D. (IS-4) | unpaid balance of PHP 1,500.00
+  - 2023-59928 | Morales, Rhea B. (AGRI-4) | unpaid balance of PHP 1,500.00
+  - 2023-65779 | Aquino, Angelica S. (AGRI-4) | unpaid balance of PHP 10,450.50
+  - 2023-85055 | Castillo, Jerome M. (CRIM-4) | unpaid balance of PHP 3,200.25
+  - 2024-25052 | Villanueva, Angelica E. (IT-3) | unpaid balance of PHP 3,200.25
+  - 2024-33361 | Salazar, Princess R. (IT-3) | unpaid balance of PHP 9,200.00
+  - 2024-57136 | Salazar, Vincent B. (IT-3) | unpaid balance of PHP 9,200.00
+  - 2024-87679 | Gonzales, Joy D. (EDMATH-3) | unpaid balance of PHP 9,200.00
+  - 2024-95243 | Reyes, Kevin E. (CRIM-3) | unpaid balance of PHP 1,500.00
+  - 2025-24758 | Villanueva, Paolo M. (AGRI-2) | unpaid balance of PHP 3,200.25
+  - 2025-29266 | Bautista, Kevin P. (EDMATH-2) | unpaid balance of PHP 10,450.50
+  - 2025-93355 | Flores, Nicole R. (IS-2) | unpaid balance of PHP 10,450.50
+  - 2026-45942 | Aquino, Ana L. (CRIM-1) | unpaid balance of PHP 10,450.50
+  - 2026-52526 | Torres, John Lloyd M. (CRIM-1) | unpaid balance of PHP 12,000.00
+  - 2026-55058 | Pascual, Mae A. (IS-1) | unpaid balance of PHP 1,500.00
+  - 2026-94256 | Mendoza, Juan C. (CRIM-1) | unpaid balance of PHP 1,500.00
+
+[Student Affairs (STUDENT_AFFAIRS)] - 0 student(s) on HOLD
+----------------------------------------------------------------------------
+  None.
