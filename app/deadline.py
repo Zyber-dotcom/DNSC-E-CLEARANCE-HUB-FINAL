@@ -3,11 +3,13 @@
 How the deadline is worked out:
   The deadline_date is set by the admin (must be a working day, after start_date).
   For backward compatibility, if only working_days is present, deadline_date is computed as Nth working day after start_date.
-Where the numbers come from (both are plain JSON files in app/reference/, edited by hand, read on every request):
-  holidays_ph.json        the national holidays and special non-working days
+Where the numbers come from:
+  holidays_ph.json        (default) the national holidays and special non-working days
+  nager.date API          when USE_NAGER_API=true, fetches holidays from date.nager.at
   clearance_period.json   the label, start_date, and deadline_date (or working_days for backward compatibility)
 """
 import json
+import os
 import re
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -15,6 +17,9 @@ from pathlib import Path
 REFERENCE_DIR = Path(__file__).resolve().parent / "reference"
 HOLIDAYS_FILE = REFERENCE_DIR / "holidays_ph.json"
 PERIOD_FILE = REFERENCE_DIR / "clearance_period.json"
+
+# API mode configuration - set USE_NAGER_API=true in environment to use nager.date API
+USE_NAGER_API = os.environ.get("USE_NAGER_API", "").lower() in ("1", "true", "yes")
 
 # The Philippines is UTC+8 all year (no daylight saving). A fixed offset needs no tzdata package, which Windows lacks by default.
 PHT = timezone(timedelta(hours=8), "PHT")
@@ -58,7 +63,22 @@ def _parse_date(text, where):
 
 
 def load_holidays(path=None):
-    """Read and check the holiday file. Returns {"days": {date: [names]}, "years": set of covered years, "all": sorted list of {"date", "name", "kind"}}."""
+    """Read and check the holiday file. Returns {"days": {date: [names]}, "years": set of covered years, "all": sorted list of {"date", "name", "kind"}}.
+
+    If USE_NAGER_API is true, fetches holidays from nager.date API instead of reading the JSON file.
+    """
+    # Check if we should use the nager.date API
+    if USE_NAGER_API:
+        # Import here to avoid circular import
+        from .holidays import load_holidays_from_api
+
+        # Determine which years to fetch (current year + next 5 years)
+        current_year = date.today().year
+        years_to_fetch = [current_year + i for i in range(6)]
+
+        return load_holidays_from_api(years_to_fetch)
+
+    # Default: read from JSON file (backward compatible)
     data = _read_json(path or HOLIDAYS_FILE)
     kinds = data.get("kinds")
     years = data.get("covered_years")
@@ -179,7 +199,8 @@ def deadline_status(period, calendar, today):
     missing = [year for year in needed if year not in calendar["years"]]
     if missing:
         warnings.append("The holiday list does not cover " + ", ".join(str(y) for y in missing) +
-                        ", so the deadline may be wrong. Ask the administrator to update holidays_ph.json.")
+                        ", so the deadline may be wrong. Ask the administrator to update holidays_ph.json " +
+                        "or set USE_NAGER_API=true to fetch holidays from the nager.date API.")
 
     return {
         "label": period["label"],
